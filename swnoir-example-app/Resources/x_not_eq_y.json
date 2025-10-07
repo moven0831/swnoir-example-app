@@ -1,0 +1,29 @@
+{
+  "noir_version": "0.30.0",
+  "hash": 12345678901234567890,
+  "backend": "plonk",
+  "abi": {
+    "parameters": [
+      {
+        "name": "x",
+        "type": {
+          "kind": "field"
+        },
+        "visibility": "private"
+      },
+      {
+        "name": "y",
+        "type": {
+          "kind": "field"
+        },
+        "visibility": "public"
+      }
+    ],
+    "return_type": null,
+    "return_visibility": "public"
+  },
+  "bytecode": "H4sIAAAAAAAA/+2WQQ7DIAxE+5wrVKmq1FN0k1tv0VMgJ+jpO7ZJaCkQqKr+bkBiGGNePgZjAwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD4vXz4cF7iuH7E6a2P7wEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgP/L6XU=",
+  "debug_symbols": {
+    "locations": {}
+  }
+}

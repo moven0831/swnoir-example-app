@@ -1,0 +1,33 @@
+{
+  "originHash" : "05c14d7f704fef8933aa6899e6b63745caff7d20fd7478cf93b872bf7875fdee",
+  "pins" : [
+    {
+      "identity" : "swoir",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/Swoir/Swoir.git",
+      "state" : {
+        "revision" : "97a08377fb2ea1410bad672155e9a9069a8e88b0",
+        "version" : "1.0.0-beta.8-5"
+      }
+    },
+    {
+      "identity" : "swoircore",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/Swoir/SwoirCore.git",
+      "state" : {
+        "revision" : "c62a53a30f61dd76575893b89f98472b52c27e80",
+        "version" : "0.10.0"
+      }
+    },
+    {
+      "identity" : "swoirenberg",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/Swoir/Swoirenberg.git",
+      "state" : {
+        "revision" : "80f58d2da3cc9b1e6b9e1831346dc684524c6ff8",
+        "version" : "1.0.0-beta.8-5"
+      }
+    }
+  ],
+  "version" : 3
+}
